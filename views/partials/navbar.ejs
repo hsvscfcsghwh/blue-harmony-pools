@@ -1,0 +1,30 @@
+<nav class="navbar" id="navbar">
+    <div class="container nav-container">
+        <a href="/" class="logo">
+            <i class="fas fa-water"></i>
+            <span class="logo-text">
+                <span class="blue">Blue</span><span class="black">Harmony</span><span class="blue">Pools</span>
+            </span>
+        </a>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" class="<%= currentPath === '/' ? 'active' : '' %>">Home</a></li>
+            <li><a href="/about" class="<%= currentPath === '/about' ? 'active' : '' %>">About</a></li>
+            <li><a href="/services" class="<%= currentPath === '/services' ? 'active' : '' %>">Services</a></li>
+            <li><a href="/contact" class="<%= currentPath === '/contact' ? 'active' : '' %>">Contact</a></li>
+            <li><a href="/whatsapp" class="whatsapp-nav-link" target="_blank"><i class="fab fa-whatsapp"></i> Chat</a></li>
+        </ul>
+    </div>
+</nav>
+
+<% if (success_msg && success_msg.length > 0) { %>
+    <div class="flash-message flash-success"><i class="fas fa-check-circle"></i> <%= success_msg %></div>
+<% } %>
+
+<% if (error_msg && error_msg.length > 0) { %>
+    <div class="flash-message flash-error"><i class="fas fa-exclamation-circle"></i> <%= error_msg %></div>
+<% } %>

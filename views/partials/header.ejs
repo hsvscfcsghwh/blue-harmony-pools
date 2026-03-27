@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- PRIMARY SEO TAGS - CAPE TOWN FOCUSED -->
+    <title><%= title %></title>
+    <meta name="description" content="<%= description %>">
+    <meta name="keywords" content="pool lining Cape Town, pool renovation Cape Town, swimming pool maintenance Cape Town, pool resurfacing Cape Town, fiberglass pool Cape Town, blue skin pool, pool repair Cape Town, pool installation Cape Town, pool services Cape Town, pool company Cape Town, pool contractors Cape Town, pool experts Cape Town, pool cleaning Cape Town, pool tile repair Cape Town, pool equipment Cape Town, best pool company in South Africa, best pool construction company, Blue harmony pools, pool pump repair Cape Town, pool heater installation Cape Town, pool lighting Cape Town, pool covers Cape Town, pool inspections Cape Town, emergency pool repair Cape Town, pool leak detection Cape Town, pool remodeling Cape Town, pool construction Cape Town, pool builders Cape Town, pool service near me Cape Town, best pool company Cape Town, affordable pool services Cape Town, professional pool services Cape Town, swimming pool companies Cape Town, pool maintenance near me, pool service Southern Suburbs, pool service Northern Suburbs, pool service Atlantic Seaboard, pool service City Bowl, pool service Stellenbosch, pool service Paarl, pool service Somerset West">
+    <meta name="author" content="Blue Harmony Pools Cape Town">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="rating" content="general">
+    
+    <!-- OPEN GRAPH / SOCIAL MEDIA TAGS -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<%= process.env.APP_URL || 'https://blueharmonypools.co.za' %><%= currentPath %>">
+    <meta property="og:title" content="<%= title %>">
+    <meta property="og:description" content="<%= description %>">
+    <meta property="og:image" content="<%= process.env.APP_URL || 'https://blueharmonypools.co.za' %>/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Blue Harmony Pools Cape Town">
+    <meta property="og:locale" content="en_ZA">
+    
+    <!-- TWITTER CARD TAGS -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@blueharmonypools">
+    <meta name="twitter:creator" content="@blueharmonypools">
+    <meta name="twitter:title" content="<%= title %>">
+    <meta name="twitter:description" content="<%= description %>">
+    <meta name="twitter:image" content="<%= process.env.APP_URL || 'https://blueharmonypools.co.za' %>/images/twitter-image.jpg">
+    
+    <!-- GEO TAGS (for local SEO - Cape Town) -->
+    <meta name="geo.region" content="ZA-WC">
+    <meta name="geo.placename" content="Cape Town">
+    <meta name="geo.position" content="-33.9249;18.4241">
+    <meta name="ICBM" content="-33.9249, 18.4241">
+    
+    <!-- VERIFICATION TAGS (add your own when you get them) -->
+    <meta name="google-site-verification" content="your-google-verification-code">
+    <meta name="msvalidate.01" content="your-bing-verification-code">
+    
+    <!-- CANONICAL URL -->
+    <link rel="canonical" href="<%= process.env.APP_URL || 'https://blueharmonypools.co.za' %><%= currentPath %>">
+    
+    <!-- ALTERNATE LANGUAGE VERSIONS -->
+    <link rel="alternate" href="<%= process.env.APP_URL || 'https://blueharmonypools.co.za' %><%= currentPath %>" hreflang="en-za">
+    <link rel="alternate" href="<%= process.env.APP_URL || 'https://blueharmonypools.co.za' %><%= currentPath %>" hreflang="en">
+    <link rel="alternate" href="<%= process.env.APP_URL || 'https://blueharmonypools.co.za' %><%= currentPath %>" hreflang="x-default">
+    
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0ea5e9">
+    
+    <!-- PRELOAD CRITICAL RESOURCES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <!-- SCHEMA MARKUP -->
+    <%- schemaMarkup || '' %>
+</head>
+<body>
